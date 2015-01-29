@@ -19,7 +19,9 @@ OpenTemplater supports three types of colors:
 
 == CMYK Colors ==
 <source lang="xml">
-<ot:CMYK cyan="[fraction]" magenta="[fraction]" yellow ="[fraction]" black="[fraction]" />
+<ot:CMYK cyan="0.3" magenta="0.2" yellow ="0.5" black="0.6" />
 </source>
+
+Each component (cyan, magenta, yellow and black) is defined as a fraction (a value between 0 and 1).
 
 
