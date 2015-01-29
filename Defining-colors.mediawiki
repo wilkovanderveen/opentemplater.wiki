@@ -1,8 +1,8 @@
 <source lang="xml">
 <ot:Colors>
-    <ot:Color key="red">
-      <ot:CMYK cyan="0.4" magenta="0" yellow ="0" black="0.10" />
-      <ot:RGB red="200" green="0" blue="0" />
+    <ot:Color key="[key]">
+      <ot:CMYK cyan="[fraction]" magenta="[fraction]" yellow ="[fraction]" black="[fraction]" />
+      <ot:RGB red="[0 - 255]" green="[0 - 255]" blue="[0 - 255]" />
       <ot:PMS name="PMS302" />
     </ot:Color>
     [...]
