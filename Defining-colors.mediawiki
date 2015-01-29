@@ -17,3 +17,9 @@ OpenTemplater supports three types of colors:
 *RGB (See: http://en.wikipedia.org/wiki/RGB_color_model)
 *PMS (See: http://en.wikipedia.org/wiki/Pantone)
 
+== CMYK Colors ==
+<source lang="xml">
+<ot:CMYK cyan="[fraction]" magenta="[fraction]" yellow ="[fraction]" black="[fraction]" />
+</source>
+
+
