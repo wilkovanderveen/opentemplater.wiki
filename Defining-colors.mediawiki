@@ -1,10 +1,13 @@
 <source lang="xml">
+<ot:Template>
 <ot:Colors>
     <ot:Color key="[key]">
       <ot:CMYK cyan="[fraction]" magenta="[fraction]" yellow ="[fraction]" black="[fraction]" />
       <ot:RGB red="[0 - 255]" green="[0 - 255]" blue="[0 - 255]" />
-      <ot:PMS name="PMS302" />
+      <ot:PMS name="[PMS Color name]" />
     </ot:Color>
     [...]
 </ot:Colors>
+</ot:Template
 </source>
+
