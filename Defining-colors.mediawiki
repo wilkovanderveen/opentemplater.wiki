@@ -13,7 +13,7 @@
 
 OpenTemplater supports three types of colors:
 
-*CMYK
-*RGB
-*PMS
+*CMYK (See: http://en.wikipedia.org/wiki/CMYK)
+*RGB (See: http://en.wikipedia.org/wiki/RGB_color_model)
+*PMS (See: http://en.wikipedia.org/wiki/Pantone)
 
