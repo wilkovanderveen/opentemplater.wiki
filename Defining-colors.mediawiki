@@ -24,4 +24,10 @@ OpenTemplater supports three types of colors:
 
 Each component (cyan, magenta, yellow and black) is defined as a fraction (a value between 0 and 1).
 
+== RGB Colors ==
+<source lang="xml">
+<ot:RGB red="10" green="82" blue="111" />
+</source>
+
+Each component (red, green and blue) is defined as a byte (a value between 0 and 255).
 
