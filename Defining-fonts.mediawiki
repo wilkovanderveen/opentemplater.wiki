@@ -1,6 +1,6 @@
 <source lang="xml">
 <ot:Fonts basePath="[fonts basepath]">
-	<ot:Font key="[jey]">
+	<ot:Font key="[key]">
 		<ot:FontStyle style="[Normal|Bold|Italic|BoldItalic]" file="[font file]" />
 		<ot:FontStyle style="Normal" file="arial.ttf" />
 		<ot:FontStyle style="Italic" file="ariali.ttf" />
@@ -8,4 +8,4 @@
 </ot:Fonts>
 </source>
 
-A font definition constists out of one or more supported fontstyles. OpenTemplater currently supports four options: Normal, Bold, Italic and BoldItalic.
+A font definition constists out of one or more supported fontstyles. OpenTemplater currently supports four options: Normal, Bold, Italic and BoldItalic. 
