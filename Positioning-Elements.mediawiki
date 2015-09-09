@@ -1,5 +1,4 @@
-## Absolute positioning ##
-
+--Absolute positioning--
 When using absolute positioning the values of the X- and Y-coordinates of the element are used. 
 
 <source lang="xml">
