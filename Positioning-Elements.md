@@ -11,4 +11,6 @@ When using absolute positioning the values of the X- and Y-coordinates of the el
           </ot:Layout>
     </ot:Rectangle>
 
+The defined element will be absolutely positioned at 20 milimeters down and 20 milimeters right from the lop left side of the container and is 170 milimeters in width and 249 in height.
+
 ## Relative positioning ##
