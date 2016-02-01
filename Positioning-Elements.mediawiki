@@ -4,7 +4,7 @@ When using absolute positioning the values of the X- and Y-coordinates of the el
 <source lang="xml">
     <ot:Rectangle key="Rectangle1">
           <ot:Layout>
-            <ot:X value="20[mm|in|pt]" />
+            <ot:X value="20mm" />
             <ot:Y value="20mm" />
             <ot:Width value="170mm" />
             <ot:Height value="249mm" />
