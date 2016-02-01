@@ -4,7 +4,7 @@ When using absolute positioning the values of the X- and Y-coordinates of the el
 <source lang="xml">
     <ot:Rectangle key="Rectangle1">
           <ot:Layout>
-            <ot:X value="20mm" />
+            <ot:X value="20[mm|in|pt]" />
             <ot:Y value="20mm" />
             <ot:Width value="170mm" />
             <ot:Height value="249mm" />
@@ -13,5 +13,7 @@ When using absolute positioning the values of the X- and Y-coordinates of the el
 </source>
 
 The defined element will be absolutely positioned at <b>20 milimeters</b> down and <b>20 milimeters</b> right from the lop left side of the container and is <b>170 milimeters</b> in width and <b>249 millimeters</b> in height.
+
+The value can be defined in different units: millimeters (mm), inches (in) or points (pt), the default unit is points, when no unit is given. 
 
 ## Relative positioning ##
