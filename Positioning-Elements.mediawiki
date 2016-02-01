@@ -16,4 +16,4 @@ The defined element will be absolutely positioned at <b>20 milimeters</b> down a
 
 The value can be defined in different units: millimeters (mm), inches (in) or points (pt), the default unit is points, when no unit is given. 
 
-## Relative positioning ##
+## Relative positioning 
