@@ -1,5 +1,6 @@
 Welcome to the opentemplater wiki!
 
-Creating templates.
-Creating elements.
-Positioning elements.
+Creating templates. <br/>
+Creating elements. <br/>
+Positioning elements. <br/>
+
